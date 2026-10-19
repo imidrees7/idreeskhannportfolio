@@ -644,7 +644,7 @@ export default function Home() {
                     <h4 className="text-2xl font-display font-bold text-white">BS in Software Engineering</h4>
                     <Badge className="bg-indigo-500/20 text-indigo-300 border-indigo-500/30 text-xs">2022 – 2026</Badge>
                   </div>
-                  <p className="text-xs text-indigo-400 font-semibold uppercase tracking-wider">University of Swat • CGPA: 3.14 / 4.0</p>
+                  <p className="text-xs text-indigo-400 font-semibold uppercase tracking-wider">University of Swat • CGPA: 3.18 / 4.0</p>
                   <p className="text-slate-300 text-sm leading-relaxed">
                     Comprehensive study of software engineering principles, algorithms, database management, and full-stack software development architectures.
                   </p>
