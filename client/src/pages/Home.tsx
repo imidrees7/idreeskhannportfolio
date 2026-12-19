@@ -579,6 +579,40 @@ export default function Home() {
               </div>
             </motion.div>
 
+            {/* Project 3: Arena Management System */}
+            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/80 backdrop-blur-xl rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-emerald-500/40 transition-all duration-300 shadow-xl">
+              <div className="p-8 sm:p-10 space-y-6">
+                <div className="flex items-center justify-between">
+                  <div className="p-4 rounded-2xl bg-emerald-500/10 text-emerald-400">
+                    <Layers className="w-7 h-7" />
+                  </div>
+                  <Badge className="bg-emerald-500/20 text-emerald-300 border-emerald-500/30">Full-Stack Project</Badge>
+                </div>
+
+                <div className="space-y-2">
+                  <h4 className="text-3xl font-display font-bold text-white">Arena Management System</h4>
+                  <p className="text-sm text-emerald-400 font-medium">Web • Desktop • Android</p>
+                </div>
+
+                <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
+                  Built a fully functional Arena Management System and delivered it as a website, a desktop application, and an Android application. The Django-powered system uses SQLite for data storage, with PyWebView and Waitress supporting the desktop app and local server, plus PyInstaller and Inno Setup for Windows packaging and installation.
+                </p>
+
+                <div className="flex flex-wrap gap-2 pt-2">
+                  {["HTML", "CSS", "JavaScript", "Python", "Django", "SQLite", "PyWebView", "Waitress", "PyInstaller", "Inno Setup", "Android App"].map((tech, i) => (
+                    <span key={i} className="px-3.5 py-1.5 rounded-full bg-slate-950 border border-white/10 text-xs text-slate-300 font-medium">
+                      {tech}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="px-10 py-5 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-xs text-slate-400 font-medium">
+                <span>One system • Three platforms</span>
+                <span className="text-emerald-400 flex items-center gap-1.5">Fully Functional <CheckCircle2 className="w-4 h-4" /></span>
+              </div>
+            </motion.div>
+
           </motion.div>
         </div>
       </section>
@@ -616,6 +650,10 @@ export default function Home() {
                     <li className="flex items-start gap-3">
                       <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
                       Applied HTML, CSS, JavaScript web design, Python data analysis, and workflow automation through academic and self-directed projects.
+                    </li>
+                    <li className="flex items-start gap-3">
+                      <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                      Built a fully functional Arena Management System for web, desktop, and Android using Django, SQLite, and a Python-based desktop packaging stack.
                     </li>
                     <li className="flex items-start gap-3">
                       <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
