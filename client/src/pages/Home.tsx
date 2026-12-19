@@ -17,7 +17,6 @@ import {
   Phone,
   Search,
   Send,
-  Sparkles,
   Terminal,
   Video,
   Wand2,
@@ -151,18 +150,13 @@ export default function Home() {
   };
 
   return (
-    <div className="min-h-screen bg-[#070b12] text-[#f1f5f9] font-sans selection:bg-amber-500 selection:text-slate-950 relative overflow-x-hidden">
-      
-      {/* Editorial Ambient Background Glows */}
-      <div className="absolute top-0 right-1/4 w-[700px] h-[700px] bg-amber-600/10 rounded-full blur-[150px] pointer-events-none -z-10" />
-      <div className="absolute top-1/2 left-10 w-[600px] h-[600px] bg-indigo-600/10 rounded-full blur-[160px] pointer-events-none -z-10" />
-      <div className="absolute bottom-10 right-10 w-[600px] h-[600px] bg-emerald-600/10 rounded-full blur-[170px] pointer-events-none -z-10" />
+    <div className="portfolio-shell min-h-screen bg-[#090d17] text-[#eff3fb] font-sans selection:bg-blue-500 selection:text-white relative overflow-x-hidden">
 
       {/* Navigation */}
-      <header className="fixed top-0 left-0 right-0 z-50 bg-[#070b12]/80 backdrop-blur-xl border-b border-white/10">
+      <header className="portfolio-header fixed top-0 left-0 right-0 z-50 bg-[#090d17]/85 backdrop-blur-xl border-b border-white/10">
         <div className="max-w-7xl mx-auto px-6 lg:px-12 h-24 flex items-center justify-between">
           <button type="button" aria-label="Back to top" className="flex items-center space-x-3 cursor-pointer text-left" onClick={() => scrollToSection("hero")}>
-            <div className="w-11 h-11 rounded-2xl bg-gradient-to-tr from-amber-500 to-indigo-600 flex items-center justify-center font-bold text-slate-950 shadow-lg shadow-amber-500/20">
+            <div className="w-11 h-11 rounded-xl bg-gradient-to-tr from-amber-500 to-indigo-600 flex items-center justify-center font-bold text-slate-950 shadow-lg shadow-amber-500/20">
               IK
             </div>
             <div>
@@ -187,11 +181,11 @@ export default function Home() {
 
           <div className="hidden xl:flex items-center space-x-4">
             <a href={CV_URL} target="_blank" rel="noopener noreferrer">
-              <Button variant="outline" className="border-amber-500/30 text-amber-400 hover:bg-amber-500/10 hover:text-amber-300 gap-2 rounded-xl">
+              <Button variant="outline" className="border-amber-500/30 text-amber-400 hover:bg-amber-500/10 hover:text-amber-300 gap-2 rounded-lg">
                 <Download className="w-4 h-4" /> CV PDF
               </Button>
             </a>
-            <Button onClick={() => scrollToSection("contact")} className="bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-semibold hover:from-amber-400 hover:to-amber-500 shadow-lg shadow-amber-500/20 rounded-xl">
+            <Button onClick={() => scrollToSection("contact")} className="bg-gradient-to-r from-amber-500 to-amber-600 text-slate-950 font-semibold hover:from-amber-400 hover:to-amber-500 shadow-lg shadow-amber-500/20 rounded-lg">
               Get in Touch
             </Button>
           </div>
@@ -219,7 +213,7 @@ export default function Home() {
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
               id="mobile-navigation"
-              className="xl:hidden max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain bg-[#070b12] border-b border-white/10 px-6 py-6 space-y-4"
+              className="portfolio-mobile-nav xl:hidden max-h-[calc(100vh-6rem)] overflow-y-auto overscroll-contain bg-[#090d17] border-b border-white/10 px-6 py-6 space-y-4"
             >
               {navigationItems.map((item) => (
                 <button
@@ -247,7 +241,7 @@ export default function Home() {
       </header>
 
       {/* Hero Section */}
-      <section id="hero" className="pt-36 pb-24 lg:pt-48 lg:pb-36 relative">
+      <section id="hero" className="portfolio-hero pt-36 pb-24 lg:pt-48 lg:pb-32 relative">
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
             
@@ -255,49 +249,39 @@ export default function Home() {
               initial={{ opacity: 0, x: shouldReduceMotion ? 0 : -30 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: shouldReduceMotion ? 0.01 : 0.7 }}
-              className="lg:col-span-7 space-y-8"
+              className="lg:col-span-7 space-y-7"
             >
-              <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-semibold tracking-widest uppercase">
-                <Sparkles className="w-4 h-4" /> Web Development • Python • Digital Marketing & SEO
+              <div className="inline-flex items-center gap-2.5 px-0 py-2 text-amber-400 text-xs font-semibold tracking-[0.16em] uppercase">
+                <span className="w-7 h-px bg-amber-500" /> Software Engineer • Web & Python
               </div>
 
-              <h1 className="text-5xl sm:text-7xl font-display font-extrabold tracking-tight leading-[1.1]">
-                Building Better <br />
+              <h1 className="w-full min-w-0 text-5xl sm:text-6xl lg:text-[5.5rem] font-display font-bold tracking-[-0.055em] leading-[1.02] max-w-4xl">
+                I build software <br className="hidden sm:block" />
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 via-orange-400 to-amber-200">
-                  Digital Experiences.
+                  that works in the real world.
                 </span>
               </h1>
 
-              <p className="text-lg sm:text-xl text-slate-300 font-normal max-w-2xl leading-relaxed">
-                Hi, I'm <strong className="text-white font-semibold">Idrees Khan</strong>, a Software Engineering graduate from the University of Swat (2026). I build responsive web applications, create Python-powered software and data workflows, and work on digital marketing and SEO to improve online visibility.
+              <p className="text-lg sm:text-xl text-slate-300 font-normal max-w-2xl leading-[1.8]">
+                I’m <strong className="text-white font-semibold">Idrees Khan</strong>, a Software Engineering graduate focused on useful web products and Python applications—from the first interface to the finished, working system.
               </p>
 
-              <div className="flex flex-wrap items-center gap-4 pt-2">
-                <Button onClick={() => scrollToSection("projects")} className="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold h-14 px-8 text-base rounded-2xl shadow-xl shadow-amber-500/20">
-                  Explore Projects
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <Button onClick={() => scrollToSection("projects")} className="bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold h-13 px-7 text-sm rounded-lg shadow-xl shadow-amber-500/20">
+                  View selected work <span aria-hidden="true">↗</span>
                 </Button>
                 <a href={CV_URL} target="_blank" rel="noopener noreferrer">
-                  <Button variant="outline" className="border-white/15 bg-white/5 hover:bg-white/10 text-slate-200 h-14 px-8 text-base font-semibold gap-3 rounded-2xl">
-                    <FileText className="w-5 h-5 text-amber-400" /> View CV Document
+                  <Button variant="outline" className="border-white/15 bg-white/5 hover:bg-white/10 text-slate-200 h-13 px-7 text-sm font-semibold gap-3 rounded-lg">
+                    <FileText className="w-4 h-4 text-amber-400" /> Download résumé
                   </Button>
                 </a>
               </div>
 
-              {/* Stats Bar */}
-              <div className="pt-8 border-t border-white/10 grid grid-cols-3 gap-6">
-                <div>
-                  <span className="text-2xl sm:text-3xl font-display font-extrabold text-amber-400 block">Web</span>
-                  <span className="text-xs text-slate-400 font-medium tracking-wide uppercase">HTML, CSS, JavaScript</span>
+              <div className="pt-7 border-t border-white/10 flex flex-wrap gap-x-8 gap-y-3 text-xs text-slate-400 font-medium tracking-wide">
+                <span>Based in Swat, Pakistan</span>
+                <span>Open to software opportunities</span>
+                <span>BS Software Engineering · 2026</span>
                 </div>
-                <div>
-                  <span className="text-2xl sm:text-3xl font-display font-extrabold text-amber-400 block">Python</span>
-                  <span className="text-xs text-slate-400 font-medium tracking-wide uppercase">Django & Data</span>
-                </div>
-                <div>
-                  <span className="text-2xl sm:text-3xl font-display font-extrabold text-amber-400 block">Marketing</span>
-                  <span className="text-xs text-slate-400 font-medium tracking-wide uppercase">Digital & SEO</span>
-                </div>
-              </div>
             </motion.div>
 
             {/* Hero Image Card */}
@@ -307,19 +291,18 @@ export default function Home() {
               transition={{ duration: shouldReduceMotion ? 0.01 : 0.7, delay: shouldReduceMotion ? 0 : 0.2 }}
               className="lg:col-span-5 flex justify-center relative"
             >
-              <div className="relative w-full max-w-md">
-                <div className="absolute inset-0 bg-gradient-to-tr from-amber-500 to-indigo-600 rounded-[2.5rem] blur-3xl opacity-20 transform rotate-6 scale-105" />
-                
-                <div className="relative rounded-[2.5rem] bg-slate-900/80 backdrop-blur-2xl border border-white/10 p-3 shadow-2xl">
-                  <div className="aspect-[3/4] w-full rounded-[2rem] overflow-hidden relative bg-slate-950">
+              <div className="relative w-full max-w-sm">
+                <div className="absolute -bottom-5 -right-5 w-full h-full border border-amber-500/30 rounded-2xl" />
+                <div className="relative rounded-2xl bg-slate-900/80 border border-white/10 p-2 shadow-2xl">
+                  <div className="aspect-[4/5] w-full rounded-xl overflow-hidden relative bg-slate-950">
                     <img 
                       src={PORTRAIT_URL} 
                       alt="Idrees Khan Portrait" 
                       className="w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-700"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-70" />
+                    <div className="portfolio-photo-shade absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-60" />
                     
-                    <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-slate-900/90 backdrop-blur-md border border-white/10 flex items-center justify-between">
+                    <div className="portfolio-photo-caption absolute bottom-4 left-4 right-4 p-4 rounded-lg bg-slate-900/90 backdrop-blur-md border border-white/10 flex items-center justify-between">
                       <div className="flex items-center space-x-3">
                         <div className="w-3 h-3 rounded-full bg-emerald-400 animate-pulse" />
                         <div>
@@ -348,12 +331,12 @@ export default function Home() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.4 }}
-            className="max-w-3xl mx-auto text-center space-y-4 mb-20"
+            className="section-heading max-w-3xl space-y-4 mb-14"
           >
-            <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">Background & Philosophy</h2>
-            <h3 className="text-4xl font-display font-extrabold tracking-tight">Professional Profile</h3>
+            <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">A little about me</h2>
+            <h3 className="text-4xl font-display font-extrabold tracking-tight">A practical approach to software.</h3>
             <p className="text-slate-400 text-lg">
-              Combining web development and Python skills with digital marketing and search engine optimization.
+              I enjoy turning everyday problems into clear, dependable digital tools.
             </p>
           </motion.div>
 
@@ -364,7 +347,7 @@ export default function Home() {
             viewport={{ once: true, amount: 0.2 }}
             className="grid grid-cols-1 md:grid-cols-3 gap-8"
           >
-            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/60 backdrop-blur-xl p-8 rounded-3xl border border-white/10 space-y-4 hover:border-amber-500/40 transition-colors">
+            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-card bg-slate-900/60 p-8 rounded-3xl border border-white/10 space-y-4 hover:border-amber-500/40 transition-colors">
               <div className="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold">
                 <Code className="w-7 h-7" />
               </div>
@@ -374,7 +357,7 @@ export default function Home() {
               </p>
             </motion.div>
 
-            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/60 backdrop-blur-xl p-8 rounded-3xl border border-white/10 space-y-4 hover:border-amber-500/40 transition-colors">
+            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-card bg-slate-900/60 p-8 rounded-3xl border border-white/10 space-y-4 hover:border-amber-500/40 transition-colors">
               <div className="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold">
                 <Search className="w-7 h-7" />
               </div>
@@ -384,7 +367,7 @@ export default function Home() {
               </p>
             </motion.div>
 
-            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/60 backdrop-blur-xl p-8 rounded-3xl border border-white/10 space-y-4 hover:border-amber-500/40 transition-colors">
+            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-card bg-slate-900/60 p-8 rounded-3xl border border-white/10 space-y-4 hover:border-amber-500/40 transition-colors">
               <div className="w-14 h-14 rounded-2xl bg-amber-500/10 text-amber-400 flex items-center justify-center font-bold">
                 <Briefcase className="w-7 h-7" />
               </div>
@@ -405,10 +388,10 @@ export default function Home() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.4 }}
-            className="max-w-3xl mx-auto text-center space-y-4 mb-20"
+            className="section-heading max-w-3xl space-y-4 mb-14"
           >
-            <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">Core Capabilities</h2>
-            <h3 className="text-4xl font-display font-extrabold tracking-tight">Web, Python & Digital Marketing</h3>
+            <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">Skills & tools</h2>
+            <h3 className="text-4xl font-display font-extrabold tracking-tight">From interface to implementation.</h3>
             <p className="text-slate-400 text-lg">
               Building responsive websites, practical Python software, and stronger search visibility.
             </p>
@@ -446,7 +429,7 @@ export default function Home() {
                 variants={revealVariants}
                 whileHover={cardHover}
                 transition={cardHoverTransition}
-                className="bg-slate-900/80 backdrop-blur-xl p-8 rounded-3xl border border-white/10 hover:border-amber-500/40 transition-all duration-300 space-y-5"
+                className="portfolio-card bg-slate-900/80 p-8 rounded-3xl border border-white/10 hover:border-amber-500/40 transition-all duration-300 space-y-5"
               >
                 <div className="p-3.5 rounded-2xl bg-slate-950 border border-white/10 w-fit">
                   {skill.icon}
@@ -494,12 +477,12 @@ export default function Home() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.4 }}
-            className="max-w-3xl mx-auto text-center space-y-4 mb-20"
+            className="section-heading max-w-3xl space-y-4 mb-14"
           >
-            <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">Featured Work</h2>
-            <h3 className="text-4xl font-display font-extrabold tracking-tight">Software Projects Showcase</h3>
+            <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">Selected work</h2>
+            <h3 className="text-4xl font-display font-extrabold tracking-tight">Projects</h3>
             <p className="text-slate-400 text-lg">
-              Engineered software systems built for resilience, scalability, and practical utility.
+              A few of the products and tools I’ve built across web, desktop, and mobile.
             </p>
           </motion.div>
 
@@ -508,11 +491,11 @@ export default function Home() {
             initial="hidden"
             whileInView="visible"
             viewport={{ once: true, amount: 0.15 }}
-            className="grid grid-cols-1 lg:grid-cols-2 gap-8"
+            className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6"
           >
             
             {/* Project 1: POS (Django) */}
-            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/80 backdrop-blur-xl rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-amber-500/40 transition-all duration-300 shadow-xl">
+            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-project-card bg-slate-900/80 rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-amber-500/40 transition-all duration-300 shadow-xl">
               <div className="p-8 sm:p-10 space-y-6">
                 <div className="flex items-center justify-between">
                   <div className="p-4 rounded-2xl bg-amber-500/10 text-amber-400">
@@ -522,7 +505,7 @@ export default function Home() {
                 </div>
 
                 <div className="space-y-2">
-                  <h4 className="text-3xl font-display font-bold text-white">Point of Sale (POS) Software</h4>
+                  <h4 className="text-2xl font-display font-bold text-white">Point of Sale (POS) Software</h4>
                   <p className="text-sm text-amber-400 font-medium">Django • Offline-First Architecture • Billing & Inventory</p>
                 </div>
 
@@ -546,7 +529,7 @@ export default function Home() {
             </motion.div>
 
             {/* Project 2: SMS (Next.js FYP) */}
-            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/80 backdrop-blur-xl rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-300 shadow-xl">
+            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-project-card bg-slate-900/80 rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-300 shadow-xl">
               <div className="p-8 sm:p-10 space-y-6">
                 <div className="flex items-center justify-between">
                   <div className="p-4 rounded-2xl bg-indigo-500/10 text-indigo-400">
@@ -556,7 +539,7 @@ export default function Home() {
                 </div>
 
                 <div className="space-y-2">
-                  <h4 className="text-3xl font-display font-bold text-white">School Management System (SMS)</h4>
+                  <h4 className="text-2xl font-display font-bold text-white">School Management System (SMS)</h4>
                   <p className="text-sm text-indigo-400 font-medium">Next.js • Modern Frontend Architecture • Interactive Dashboard</p>
                 </div>
 
@@ -580,7 +563,7 @@ export default function Home() {
             </motion.div>
 
             {/* Project 3: Arena Management System */}
-            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/80 backdrop-blur-xl rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-emerald-500/40 transition-all duration-300 shadow-xl">
+            <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-project-card bg-slate-900/80 rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-emerald-500/40 transition-all duration-300 shadow-xl">
               <div className="p-8 sm:p-10 space-y-6">
                 <div className="flex items-center justify-between">
                   <div className="p-4 rounded-2xl bg-emerald-500/10 text-emerald-400">
@@ -590,7 +573,7 @@ export default function Home() {
                 </div>
 
                 <div className="space-y-2">
-                  <h4 className="text-3xl font-display font-bold text-white">Arena Management System</h4>
+                  <h4 className="text-2xl font-display font-bold text-white">Arena Management System</h4>
                   <p className="text-sm text-emerald-400 font-medium">Web • Desktop • Android</p>
                 </div>
 
@@ -631,16 +614,16 @@ export default function Home() {
             {/* Experience */}
             <motion.div variants={revealVariants} className="space-y-8">
               <div className="space-y-2">
-                <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">Professional Career</h2>
+                <h2 className="text-xs uppercase tracking-[0.2em] text-amber-400 font-bold">Career</h2>
                 <h3 className="text-4xl font-display font-extrabold">Experience</h3>
               </div>
 
               <div className="space-y-6 border-l-2 border-white/10 pl-8 ml-3">
-                <div className="relative space-y-4">
+                <div className="portfolio-timeline-entry relative space-y-4">
                   <div className="absolute -left-[37px] top-1.5 w-4 h-4 rounded-full bg-amber-500 border-4 border-[#070b12]" />
                   <div className="flex items-center justify-between">
-                    <h4 className="text-2xl font-display font-bold text-white">Fresher & Active Job Seeker</h4>
-                    <Badge variant="outline" className="border-amber-500/30 text-amber-400 text-xs">Present</Badge>
+                    <h4 className="text-2xl font-display font-bold text-white">Early-Career Software Engineer</h4>
+                    <Badge variant="outline" className="border-amber-500/30 text-amber-400 text-xs">Open to work</Badge>
                   </div>
                   <p className="text-xs text-amber-400/90 font-semibold uppercase tracking-wider">Web Development, Python & Digital Marketing</p>
                   <p className="text-slate-300 text-sm leading-relaxed">
@@ -676,7 +659,7 @@ export default function Home() {
               </div>
 
               <div className="space-y-6 border-l-2 border-white/10 pl-8 ml-3">
-                <div className="relative space-y-4">
+                <div className="portfolio-timeline-entry relative space-y-4">
                   <div className="absolute -left-[37px] top-1.5 w-4 h-4 rounded-full bg-indigo-500 border-4 border-[#070b12]" />
                   <div className="flex items-center justify-between">
                     <h4 className="text-2xl font-display font-bold text-white">BS in Software Engineering</h4>
@@ -778,7 +761,7 @@ export default function Home() {
 
             {/* Form */}
             <motion.div variants={revealVariants} className="lg:col-span-7">
-              <motion.div whileHover={cardHover} transition={cardHoverTransition} className="bg-slate-900/90 backdrop-blur-xl p-8 sm:p-12 rounded-3xl border border-white/10 shadow-2xl space-y-6">
+              <motion.div whileHover={cardHover} transition={cardHoverTransition} className="portfolio-contact-card bg-slate-900/90 p-8 sm:p-12 rounded-3xl border border-white/10 shadow-2xl space-y-6">
                 <div className="space-y-2">
                   <h4 className="text-2xl font-display font-bold text-white">Send a Direct Message</h4>
                   <p className="text-sm text-slate-400">Fill out the form below and Idrees will respond promptly.</p>
@@ -842,7 +825,7 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="py-12 border-t border-white/10 bg-[#070b12] text-slate-400 text-sm">
+      <footer className="portfolio-footer py-12 border-t border-white/10 bg-[#090d17] text-slate-400 text-sm">
         <div className="max-w-7xl mx-auto px-6 lg:px-12 flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
           <div className="flex items-center space-x-3">
             <div className="w-9 h-9 rounded-xl bg-amber-500 flex items-center justify-center font-extrabold text-slate-950 text-xs">
@@ -855,7 +838,7 @@ export default function Home() {
           </div>
 
           <div className="text-xs text-slate-500">
-            © {new Date().getFullYear()} Idrees Khan. All rights reserved. Built with editorial precision.
+            © {new Date().getFullYear()} Idrees Khan. Designed and built by me.
           </div>
 
           <div className="flex items-center space-x-5">
