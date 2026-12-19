@@ -240,14 +240,14 @@
 .portfolio-project-card::before {
   content: "";
   display: block;
-  height: 132px;
+  height: 56px;
   border-bottom: 1px solid var(--portfolio-line);
   background-color: #111a29;
   background-image:
-    radial-gradient(ellipse at 75% 40%, rgba(71, 117, 240, 0.28), transparent 42%),
-    linear-gradient(rgba(140, 160, 200, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 160, 200, 0.08) 1px, transparent 1px);
-  background-size: auto, 24px 24px, 24px 24px;
+    radial-gradient(ellipse at 75% 40%, rgba(71, 117, 240, 0.18), transparent 48%),
+    linear-gradient(rgba(140, 160, 200, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 160, 200, 0.055) 1px, transparent 1px);
+  background-size: auto, 20px 20px, 20px 20px;
 }
 
 .portfolio-project-card::after {
@@ -273,18 +273,18 @@
 
 .portfolio-project-card:nth-child(2)::before {
   background-image:
-    radial-gradient(ellipse at 28% 60%, rgba(29, 171, 146, 0.2), transparent 42%),
-    linear-gradient(rgba(140, 160, 200, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 160, 200, 0.08) 1px, transparent 1px);
-  background-size: auto, 24px 24px, 24px 24px;
+    radial-gradient(ellipse at 28% 60%, rgba(29, 171, 146, 0.14), transparent 48%),
+    linear-gradient(rgba(140, 160, 200, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 160, 200, 0.055) 1px, transparent 1px);
+  background-size: auto, 20px 20px, 20px 20px;
 }
 
 .portfolio-project-card:nth-child(3)::before {
   background-image:
-    radial-gradient(ellipse at 72% 45%, rgba(127, 92, 238, 0.24), transparent 42%),
-    linear-gradient(rgba(140, 160, 200, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(140, 160, 200, 0.08) 1px, transparent 1px);
-  background-size: auto, 24px 24px, 24px 24px;
+    radial-gradient(ellipse at 72% 45%, rgba(127, 92, 238, 0.16), transparent 48%),
+    linear-gradient(rgba(140, 160, 200, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(140, 160, 200, 0.055) 1px, transparent 1px);
+  background-size: auto, 20px 20px, 20px 20px;
 }
 
 .portfolio-project-card:hover {
@@ -293,7 +293,7 @@
 }
 
 .portfolio-project-card > div:first-child {
-  padding: 1.75rem;
+  padding: 1.25rem 1.4rem;
 }
 
 .portfolio-project-card > div:last-child {

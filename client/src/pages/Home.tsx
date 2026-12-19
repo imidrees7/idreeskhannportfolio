@@ -496,103 +496,103 @@ export default function Home() {
             
             {/* Project 1: POS (Django) */}
             <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-project-card bg-slate-900/80 rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-amber-500/40 transition-all duration-300 shadow-xl">
-              <div className="p-8 sm:p-10 space-y-6">
+              <div className="p-6 space-y-4">
                 <div className="flex items-center justify-between">
-                  <div className="p-4 rounded-2xl bg-amber-500/10 text-amber-400">
-                    <Terminal className="w-7 h-7" />
+                  <div className="p-3 rounded-xl bg-amber-500/10 text-amber-400">
+                    <Terminal className="w-5 h-5" />
                   </div>
                   <Badge className="bg-amber-500/20 text-amber-300 border-amber-500/30">Self-Directed Project</Badge>
                 </div>
 
-                <div className="space-y-2">
-                  <h4 className="text-2xl font-display font-bold text-white">Point of Sale (POS) Software</h4>
-                  <p className="text-sm text-amber-400 font-medium">Django • Offline-First Architecture • Billing & Inventory</p>
+                <div className="space-y-1.5">
+                  <h4 className="text-xl font-display font-bold text-white">Point of Sale (POS) Software</h4>
+                  <p className="text-xs text-amber-400 font-medium">Django • Offline-first • Billing & inventory</p>
                 </div>
 
-                <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  Engineered a fully offline Point of Sale system using Django, enabling sales, billing, and inventory management without an internet connection. Designed resilient backend data models and workflows to keep operations seamless in low-connectivity retail environments.
+                <p className="text-slate-300 text-sm leading-relaxed">
+                  Offline-first Django POS for retail, covering sales, billing, and inventory. Built to keep daily operations running without internet.
                 </p>
 
-                <div className="flex flex-wrap gap-2 pt-2">
+                <div className="flex flex-wrap gap-1.5 pt-1">
                   {["Django", "Python", "SQLite", "Offline Synchronization", "Inventory Engine"].map((tech, i) => (
-                    <span key={i} className="px-3.5 py-1.5 rounded-full bg-slate-950 border border-white/10 text-xs text-slate-300 font-medium">
+                    <span key={i} className="px-2.5 py-1 rounded-full bg-slate-950 border border-white/10 text-[10px] text-slate-300 font-medium">
                       {tech}
                     </span>
                   ))}
                 </div>
               </div>
 
-              <div className="px-10 py-5 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-xs text-slate-400 font-medium">
-                <span>Reliability: 100% Offline Ready</span>
-                <span className="text-amber-400 flex items-center gap-1.5">Production Grade <CheckCircle2 className="w-4 h-4" /></span>
+              <div className="px-6 py-3 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-[10px] text-slate-400 font-medium">
+                <span>Works offline</span>
+                <span className="text-amber-400 flex items-center gap-1">Retail-ready <CheckCircle2 className="w-3.5 h-3.5" /></span>
               </div>
             </motion.div>
 
             {/* Project 2: SMS (Next.js FYP) */}
             <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-project-card bg-slate-900/80 rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-indigo-500/40 transition-all duration-300 shadow-xl">
-              <div className="p-8 sm:p-10 space-y-6">
+              <div className="p-6 space-y-4">
                 <div className="flex items-center justify-between">
-                  <div className="p-4 rounded-2xl bg-indigo-500/10 text-indigo-400">
-                    <GraduationCap className="w-7 h-7" />
+                  <div className="p-3 rounded-xl bg-indigo-500/10 text-indigo-400">
+                    <GraduationCap className="w-5 h-5" />
                   </div>
                   <Badge className="bg-indigo-500/20 text-indigo-300 border-indigo-500/30">Final Year Project (FYP)</Badge>
                 </div>
 
-                <div className="space-y-2">
-                  <h4 className="text-2xl font-display font-bold text-white">School Management System (SMS)</h4>
-                  <p className="text-sm text-indigo-400 font-medium">Next.js • Modern Frontend Architecture • Interactive Dashboard</p>
+                <div className="space-y-1.5">
+                  <h4 className="text-xl font-display font-bold text-white">School Management System</h4>
+                  <p className="text-xs text-indigo-400 font-medium">Next.js • Interactive dashboard</p>
                 </div>
 
-                <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  Developed a comprehensive School Management System as a final year project using Next.js to digitize and streamline school administration processes. Implemented interactive modules to manage student records, attendance tracking, and academic workflows for administrators, teachers, and students.
+                <p className="text-slate-300 text-sm leading-relaxed">
+                  A school administration dashboard for student records, attendance, and academic workflows—built as my final-year project.
                 </p>
 
-                <div className="flex flex-wrap gap-2 pt-2">
+                <div className="flex flex-wrap gap-1.5 pt-1">
                   {["Next.js", "React", "JavaScript", "Component Architecture", "Role-Based UI", "Admin Dashboard"].map((tech, i) => (
-                    <span key={i} className="px-3.5 py-1.5 rounded-full bg-slate-950 border border-white/10 text-xs text-slate-300 font-medium">
+                    <span key={i} className="px-2.5 py-1 rounded-full bg-slate-950 border border-white/10 text-[10px] text-slate-300 font-medium">
                       {tech}
                     </span>
                   ))}
                 </div>
               </div>
 
-              <div className="px-10 py-5 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-xs text-slate-400 font-medium">
+              <div className="px-6 py-3 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-[10px] text-slate-400 font-medium">
                 <span>University of Swat • FYP</span>
-                <span className="text-indigo-400 flex items-center gap-1.5">Validated Success <CheckCircle2 className="w-4 h-4" /></span>
+                <span className="text-indigo-400 flex items-center gap-1">Completed <CheckCircle2 className="w-3.5 h-3.5" /></span>
               </div>
             </motion.div>
 
             {/* Project 3: Arena Management System */}
             <motion.div variants={revealVariants} whileHover={cardHover} transition={cardHoverTransition} className="portfolio-project-card bg-slate-900/80 rounded-3xl border border-white/10 overflow-hidden flex flex-col justify-between hover:border-emerald-500/40 transition-all duration-300 shadow-xl">
-              <div className="p-8 sm:p-10 space-y-6">
+              <div className="p-6 space-y-4">
                 <div className="flex items-center justify-between">
-                  <div className="p-4 rounded-2xl bg-emerald-500/10 text-emerald-400">
-                    <Layers className="w-7 h-7" />
+                  <div className="p-3 rounded-xl bg-emerald-500/10 text-emerald-400">
+                    <Layers className="w-5 h-5" />
                   </div>
                   <Badge className="bg-emerald-500/20 text-emerald-300 border-emerald-500/30">Full-Stack Project</Badge>
                 </div>
 
-                <div className="space-y-2">
-                  <h4 className="text-2xl font-display font-bold text-white">Arena Management System</h4>
-                  <p className="text-sm text-emerald-400 font-medium">Web • Desktop • Android</p>
+                <div className="space-y-1.5">
+                  <h4 className="text-xl font-display font-bold text-white">Arena Management System</h4>
+                  <p className="text-xs text-emerald-400 font-medium">Web • Desktop • Android</p>
                 </div>
 
-                <p className="text-slate-300 text-sm sm:text-base leading-relaxed">
-                  Built a fully functional Arena Management System and delivered it as a website, a desktop application, and an Android application. The Django-powered system uses SQLite for data storage, with PyWebView and Waitress supporting the desktop app and local server, plus PyInstaller and Inno Setup for Windows packaging and installation.
+                <p className="text-slate-300 text-sm leading-relaxed">
+                  One Django system delivered for web, Windows desktop, and Android. PyWebView and Waitress power the desktop app; PyInstaller and Inno Setup package it for Windows.
                 </p>
 
-                <div className="flex flex-wrap gap-2 pt-2">
+                <div className="flex flex-wrap gap-1.5 pt-1">
                   {["HTML", "CSS", "JavaScript", "Python", "Django", "SQLite", "PyWebView", "Waitress", "PyInstaller", "Inno Setup", "Android App"].map((tech, i) => (
-                    <span key={i} className="px-3.5 py-1.5 rounded-full bg-slate-950 border border-white/10 text-xs text-slate-300 font-medium">
+                    <span key={i} className="px-2.5 py-1 rounded-full bg-slate-950 border border-white/10 text-[10px] text-slate-300 font-medium">
                       {tech}
                     </span>
                   ))}
                 </div>
               </div>
 
-              <div className="px-10 py-5 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-xs text-slate-400 font-medium">
+              <div className="px-6 py-3 bg-slate-950/60 border-t border-white/10 flex items-center justify-between text-[10px] text-slate-400 font-medium">
                 <span>One system • Three platforms</span>
-                <span className="text-emerald-400 flex items-center gap-1.5">Fully Functional <CheckCircle2 className="w-4 h-4" /></span>
+                <span className="text-emerald-400 flex items-center gap-1">Fully functional <CheckCircle2 className="w-3.5 h-3.5" /></span>
               </div>
             </motion.div>
 
